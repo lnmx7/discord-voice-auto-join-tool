@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-voice-auto-join-tool) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/vois_tool.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `JavaScript` `Node.js` `Voice` `Discord Tools` `Tool`
 
 ## 🚀 Setup
