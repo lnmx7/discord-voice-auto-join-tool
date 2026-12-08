@@ -2,7 +2,7 @@
 
 > A tool that joins tokens to voice channels to collect XP on Discord.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-voice-auto-join-tool) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/vois_tool.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/discord-voice-auto-join-tool) · [⬇️ Download / تحميل](https://lnmxapp.com/files/vois_tool.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -36,6 +36,6 @@ node index.js
 أداة لإدخال التوكنات الى الرومات الصوتيه لجمع ال xp في Discord.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-voice-auto-join-tool/releases)
